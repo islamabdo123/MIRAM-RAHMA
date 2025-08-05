@@ -1,0 +1,1959 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ميرام ورحمة للأعمال الفنية | MIRAM & RAHMA TECHNICAL WORKS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        .arabic-text {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .english-text {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Modern Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.8);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .animate-slideInLeft {
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+        
+        .animate-slideInRight {
+            animation: slideInRight 0.8s ease-out forwards;
+        }
+        
+        .animate-scaleIn {
+            animation: scaleIn 0.6s ease-out forwards;
+        }
+        
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .animate-pulse-custom {
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        /* Modern Gradients */
+        .gradient-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-secondary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+        
+        .gradient-accent {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+        
+        .gradient-gold {
+            background: linear-gradient(135deg, #ffd89b 0%, #19547b 100%);
+        }
+        
+        .gradient-dark {
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+        }
+        
+        /* Glass Effect */
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        /* Hover Effects */
+        .hover-lift {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Modern Card Styles */
+        .modern-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Responsive Typography */
+        @media (max-width: 640px) {
+            .hero-title {
+                font-size: 2rem !important;
+            }
+            .hero-subtitle {
+                font-size: 1.25rem !important;
+            }
+        }
+        
+        @media (min-width: 1920px) {
+            .hero-title {
+                font-size: 4rem !important;
+            }
+            .hero-subtitle {
+                font-size: 2.5rem !important;
+            }
+        }
+        
+        /* Smart TV Optimization */
+        @media (min-width: 1920px) {
+            .container {
+                max-width: 1600px;
+            }
+            .text-base {
+                font-size: 1.25rem;
+            }
+            .text-lg {
+                font-size: 1.5rem;
+            }
+            .text-xl {
+                font-size: 1.75rem;
+            }
+        }
+        
+        /* Navigation Styles */
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* Loading Animation */
+        .loading-dots {
+            display: inline-block;
+        }
+        
+        .loading-dots::after {
+            content: '';
+            animation: dots 1.5s steps(5, end) infinite;
+        }
+        
+        @keyframes dots {
+            0%, 20% {
+                color: rgba(0,0,0,0);
+                text-shadow: .25em 0 0 rgba(0,0,0,0), .5em 0 0 rgba(0,0,0,0), .75em 0 0 rgba(0,0,0,0);
+            }
+            40% {
+                color: black;
+                text-shadow: .25em 0 0 rgba(0,0,0,0), .5em 0 0 rgba(0,0,0,0), .75em 0 0 rgba(0,0,0,0);
+            }
+            60% {
+                text-shadow: .25em 0 0 black, .5em 0 0 rgba(0,0,0,0), .75em 0 0 rgba(0,0,0,0);
+            }
+            80%, 100% {
+                text-shadow: .25em 0 0 black, .5em 0 0 black, .75em 0 0 black;
+            }
+        }
+        
+        /* Language Toggle Button */
+        .lang-toggle {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .lang-toggle::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s;
+        }
+        
+        .lang-toggle:hover::before {
+            left: 100%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 overflow-x-hidden">
+    <!-- Modern Navigation -->
+    <nav class="fixed top-0 w-full z-50 transition-all duration-300" id="navbar">
+        <div class="modern-card">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <!-- Logo -->
+                    <div class="flex items-center">
+                        <div class="gradient-primary w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-lg animate-pulse-custom">
+                            🏗️
+                        </div>
+                        <span class="mr-3 font-bold text-gray-800 hidden sm:block" data-ar="ميرام ورحمة" data-en="MIRAM & RAHMA">ميرام ورحمة</span>
+                    </div>
+                    
+                    <!-- Navigation Links -->
+                    <div class="hidden md:flex space-x-8 space-x-reverse">
+                        <a href="#hero" class="nav-link text-gray-700 hover:text-blue-600 font-medium" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                        <a href="#about" class="nav-link text-gray-700 hover:text-blue-600 font-medium" data-ar="من نحن" data-en="About Us">من نحن</a>
+                        <a href="#management" class="nav-link text-gray-700 hover:text-blue-600 font-medium" data-ar="الإدارة" data-en="Management">الإدارة</a>
+                        <a href="#achievements" class="nav-link text-gray-700 hover:text-blue-600 font-medium" data-ar="الإنجازات" data-en="Achievements">الإنجازات</a>
+                        <a href="#partners" class="nav-link text-gray-700 hover:text-blue-600 font-medium" data-ar="الشركاء" data-en="Partners">الشركاء</a>
+                        <a href="#workers" class="nav-link text-gray-700 hover:text-blue-600 font-medium" data-ar="العمال" data-en="Workers">العمال</a>
+                        <a href="#contact" class="nav-link text-gray-700 hover:text-blue-600 font-medium" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a>
+                    </div>
+                    
+                    <!-- Language Toggle -->
+                    <button id="langToggle" class="lang-toggle gradient-primary text-white px-4 py-2 rounded-full font-semibold transition-all hover:scale-105 flex items-center gap-2">
+                        <span id="langIcon">🇦🇪</span>
+                        <span id="langText">العربية</span>
+                    </button>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button id="mobileMenuBtn" class="md:hidden text-gray-700">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden modern-card mt-2 mx-4 rounded-lg">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#hero" class="block py-2 text-gray-700 hover:text-blue-600" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600" data-ar="من نحن" data-en="About Us">من نحن</a>
+                <a href="#management" class="block py-2 text-gray-700 hover:text-blue-600" data-ar="الإدارة" data-en="Management">الإدارة</a>
+                <a href="#achievements" class="block py-2 text-gray-700 hover:text-blue-600" data-ar="الإنجازات" data-en="Achievements">الإنجازات</a>
+                <a href="#partners" class="block py-2 text-gray-700 hover:text-blue-600" data-ar="الشركاء" data-en="Partners">الشركاء</a>
+                <a href="#workers" class="block py-2 text-gray-700 hover:text-blue-600" data-ar="العمال" data-en="Workers">العمال</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600" data-ar="اتصل بنا" data-en="Contact">اتصل بنا</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center gradient-primary relative overflow-hidden">
+        <!-- Animated Background Elements -->
+        <div class="absolute inset-0">
+            <div class="absolute top-20 left-20 w-32 h-32 bg-white bg-opacity-10 rounded-full animate-float"></div>
+            <div class="absolute bottom-20 right-20 w-24 h-24 bg-white bg-opacity-10 rounded-full animate-float" style="animation-delay: 1s;"></div>
+            <div class="absolute top-1/2 left-10 w-16 h-16 bg-white bg-opacity-10 rounded-full animate-float" style="animation-delay: 2s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 text-center text-white relative z-10">
+            <div class="animate-fadeInUp">
+                <!-- Company Logo -->
+                <div class="w-32 h-32 mx-auto mb-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center animate-pulse-custom">
+                    <span class="text-6xl">🏗️</span>
+                </div>
+                
+                <!-- Company Name -->
+                <h1 class="hero-title text-5xl md:text-6xl font-bold mb-4 leading-tight">
+                    <span class="arabic-text" data-ar="ميرام ورحمة" data-en="MIRAM & RAHMA">ميرام ورحمة</span>
+                </h1>
+                <h2 class="hero-subtitle text-2xl md:text-3xl font-semibold mb-6 opacity-90">
+                    <span class="arabic-text" data-ar="للأعمال الفنية" data-en="TECHNICAL WORKS">للأعمال الفنية</span>
+                </h2>
+                
+                <!-- Company Tagline -->
+                <p class="text-xl md:text-2xl mb-8 opacity-80 max-w-3xl mx-auto leading-relaxed">
+                    <span data-ar="نبني المستقبل بأيدي خبيرة ورؤية متقدمة" data-en="Building the future with expert hands and advanced vision">نبني المستقبل بأيدي خبيرة ورؤية متقدمة</span>
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <button onclick="scrollToSection('about')" class="bg-white text-blue-600 px-8 py-4 rounded-full font-bold text-lg hover:bg-opacity-90 transition-all hover:scale-105 shadow-lg">
+                        <span data-ar="تعرف علينا" data-en="Learn About Us">تعرف علينا</span>
+                    </button>
+                    <button onclick="scrollToSection('management')" class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-blue-600 transition-all hover:scale-105">
+                        <span data-ar="فريق الإدارة" data-en="Management Team">فريق الإدارة</span>
+                    </button>
+                </div>
+                
+                <!-- Stats -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 max-w-4xl mx-auto">
+                    <div class="text-center animate-scaleIn" style="animation-delay: 0.2s;">
+                        <div class="text-3xl md:text-4xl font-bold mb-2">2014</div>
+                        <div class="text-sm md:text-base opacity-80" data-ar="سنة التأسيس" data-en="Founded">سنة التأسيس</div>
+                    </div>
+                    <div class="text-center animate-scaleIn" style="animation-delay: 0.4s;">
+                        <div class="text-3xl md:text-4xl font-bold mb-2">150+</div>
+                        <div class="text-sm md:text-base opacity-80" data-ar="عامل محترف" data-en="Professional Workers">عامل محترف</div>
+                    </div>
+                    <div class="text-center animate-scaleIn" style="animation-delay: 0.6s;">
+                        <div class="text-3xl md:text-4xl font-bold mb-2">11+</div>
+                        <div class="text-sm md:text-base opacity-80" data-ar="مشروع نشط" data-en="Active Projects">مشروع نشط</div>
+                    </div>
+                    <div class="text-center animate-scaleIn" style="animation-delay: 0.8s;">
+                        <div class="text-3xl md:text-4xl font-bold mb-2">4</div>
+                        <div class="text-sm md:text-base opacity-80" data-ar="شركات فرعية" data-en="Subsidiaries">شركات فرعية</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-white rounded-full flex justify-center">
+                <div class="w-1 h-3 bg-white rounded-full mt-2 animate-pulse"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section - NEW POSITION -->
+    <section id="about" class="py-20 bg-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <div class="absolute inset-0" style="background-image: url('data:image/svg+xml,<svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><g fill="%23000000" fill-opacity="0.1"><circle cx="30" cy="30" r="2"/></g></g></svg>');"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-16 animate-fadeInUp">
+                <div class="inline-block gradient-accent text-white px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                    <span data-ar="من نحن" data-en="Who We Are">من نحن</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    <span data-ar="عن الشركة" data-en="About Company">عن الشركة</span>
+                </h2>
+                <div class="w-24 h-1 gradient-accent mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="max-w-7xl mx-auto">
+                <!-- Main Content Grid -->
+                <div class="grid lg:grid-cols-2 gap-16 items-center mb-16">
+                    <!-- Company Story -->
+                    <div class="animate-slideInLeft">
+                        <div class="modern-card rounded-3xl p-8 hover-lift">
+                            <div class="flex items-center mb-6">
+                                <div class="gradient-primary w-16 h-16 rounded-full flex items-center justify-center text-3xl mr-4 animate-pulse-custom">
+                                    🏗️
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-800">
+                                    <span data-ar="رحلة النجاح" data-en="Success Journey">رحلة النجاح</span>
+                                </h3>
+                            </div>
+                            
+                            <div class="space-y-4 text-gray-700 leading-relaxed">
+                                <p class="text-lg" data-ar="تأسست شركة 'ميرام ورحمة للأعمال الفنية' في عام 2014، ومنذ ذلك الحين وهي تسير بثبات نحو الريادة في مجال الأعمال الفنية والهندسية في دبي ومنطقة الخليج." data-en="Founded in 2014, Miram & Rahma Technical Works has steadily progressed toward leadership in the technical and engineering works sector in Dubai and the Gulf region.">
+                                    تأسست شركة "ميرام ورحمة للأعمال الفنية" في عام 2014، ومنذ ذلك الحين وهي تسير بثبات نحو الريادة في مجال الأعمال الفنية والهندسية في دبي ومنطقة الخليج.
+                                </p>
+                                
+                                <p class="text-lg" data-ar="تتميز شركتنا بفريق عمل محترف يضم مهندسين وفنيين وعمال ذوي خبرة عالية، يعملون بشغف والتزام لتقديم أفضل الحلول الفنية المتكاملة التي تلبي متطلبات السوق المتطورة." data-en="Our company boasts a professional team of engineers, technicians, and skilled workers who are passionate and committed to delivering the best integrated technical solutions that meet evolving market demands.">
+                                    تتميز شركتنا بفريق عمل محترف يضم مهندسين وفنيين وعمال ذوي خبرة عالية، يعملون بشغف والتزام لتقديم أفضل الحلول الفنية المتكاملة التي تلبي متطلبات السوق المتطورة.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Innovation & Vision -->
+                    <div class="animate-slideInRight">
+                        <div class="modern-card rounded-3xl p-8 hover-lift">
+                            <div class="flex items-center mb-6">
+                                <div class="gradient-gold w-16 h-16 rounded-full flex items-center justify-center text-3xl mr-4 animate-pulse-custom">
+                                    💡
+                                </div>
+                                <h3 class="text-2xl font-bold text-gray-800">
+                                    <span data-ar="الابتكار والرؤية" data-en="Innovation & Vision">الابتكار والرؤية</span>
+                                </h3>
+                            </div>
+                            
+                            <div class="space-y-4 text-gray-700 leading-relaxed">
+                                <p class="text-lg" data-ar="نحرص على الابتكار واستخدام أحدث التقنيات في عمليات التصميم والتنفيذ، مما يضمن جودة عالية ودقة في التنفيذ. رؤيتنا ترتكز على بناء علاقات شراكة طويلة الأمد مع عملائنا، وتحقيق نمو مستدام ينعكس إيجابياً على مشاريعهم وأهدافهم." data-en="We emphasize innovation and the use of the latest technologies in design and execution, ensuring high quality and precision in all projects. Our vision is centered around building long-term partnerships with clients and achieving sustainable growth that positively impacts their projects and goals.">
+                                    نحرص على الابتكار واستخدام أحدث التقنيات في عمليات التصميم والتنفيذ، مما يضمن جودة عالية ودقة في التنفيذ. رؤيتنا ترتكز على بناء علاقات شراكة طويلة الأمد مع عملائنا، وتحقيق نمو مستدام ينعكس إيجابياً على مشاريعهم وأهدافهم.
+                                </p>
+                                
+                                <p class="text-lg" data-ar="تتميز ميرام ورحمة بثقافة عمل تعتمد على التعاون وروح الفريق، حيث نؤمن بأن نجاحنا يبدأ من نجاح موظفينا وعملائنا على حد سواء." data-en="Miram & Rahma fosters a collaborative work culture based on teamwork, believing that our success starts with the success of our employees and clients alike.">
+                                    تتميز ميرام ورحمة بثقافة عمل تعتمد على التعاون وروح الفريق، حيث نؤمن بأن نجاحنا يبدأ من نجاح موظفينا وعملائنا على حد سواء.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Company Values & Commitment -->
+                <div class="animate-fadeInUp">
+                    <div class="gradient-dark text-white rounded-3xl p-8 md:p-12">
+                        <div class="text-center mb-8">
+                            <div class="gradient-accent w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-4xl">
+                                🎯
+                            </div>
+                            <h3 class="text-2xl md:text-3xl font-bold mb-4">
+                                <span data-ar="التزامنا وقيمنا" data-en="Our Commitment & Values">التزامنا وقيمنا</span>
+                            </h3>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-8">
+                            <div>
+                                <p class="text-lg leading-relaxed mb-6" data-ar="نحن ملتزمون بأعلى معايير السلامة والجودة، مع حرص مستمر على تطوير مهاراتنا والاستجابة السريعة لمتطلبات السوق." data-en="We are committed to the highest standards of safety and quality, with continuous efforts to develop our skills and respond swiftly to market needs.">
+                                    نحن ملتزمون بأعلى معايير السلامة والجودة، مع حرص مستمر على تطوير مهاراتنا والاستجابة السريعة لمتطلبات السوق.
+                                </p>
+                                
+                                <div class="space-y-3">
+                                    <div class="flex items-center">
+                                        <div class="bg-white bg-opacity-20 w-8 h-8 rounded-full flex items-center justify-center text-sm mr-3">✓</div>
+                                        <span data-ar="أعلى معايير السلامة والجودة" data-en="Highest safety and quality standards">أعلى معايير السلامة والجودة</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="bg-white bg-opacity-20 w-8 h-8 rounded-full flex items-center justify-center text-sm mr-3">✓</div>
+                                        <span data-ar="تطوير مستمر للمهارات" data-en="Continuous skill development">تطوير مستمر للمهارات</span>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <div class="bg-white bg-opacity-20 w-8 h-8 rounded-full flex items-center justify-center text-sm mr-3">✓</div>
+                                        <span data-ar="استجابة سريعة لمتطلبات السوق" data-en="Quick response to market needs">استجابة سريعة لمتطلبات السوق</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="text-center bg-white bg-opacity-10 rounded-2xl p-4">
+                                        <div class="text-3xl font-bold mb-1">10+</div>
+                                        <div class="text-sm opacity-80" data-ar="سنوات خبرة" data-en="Years Experience">سنوات خبرة</div>
+                                    </div>
+                                    <div class="text-center bg-white bg-opacity-10 rounded-2xl p-4">
+                                        <div class="text-3xl font-bold mb-1">150+</div>
+                                        <div class="text-sm opacity-80" data-ar="موظف محترف" data-en="Professional Staff">موظف محترف</div>
+                                    </div>
+                                    <div class="text-center bg-white bg-opacity-10 rounded-2xl p-4">
+                                        <div class="text-3xl font-bold mb-1">100+</div>
+                                        <div class="text-sm opacity-80" data-ar="مشروع مكتمل" data-en="Completed Projects">مشروع مكتمل</div>
+                                    </div>
+                                    <div class="text-center bg-white bg-opacity-10 rounded-2xl p-4">
+                                        <div class="text-3xl font-bold mb-1">4</div>
+                                        <div class="text-sm opacity-80" data-ar="شركات فرعية" data-en="Subsidiaries">شركات فرعية</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Services Overview -->
+                <div class="mt-16 animate-fadeInUp">
+                    <div class="text-center mb-12">
+                        <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">
+                            <span data-ar="خدماتنا المتخصصة" data-en="Our Specialized Services">خدماتنا المتخصصة</span>
+                        </h3>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="modern-card rounded-2xl p-6 text-center hover-lift">
+                            <div class="gradient-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                                🧱
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2" data-ar="أعمال البلوك" data-en="Block Works">أعمال البلوك</h4>
+                            <p class="text-sm text-gray-600" data-ar="تنفيذ احترافي" data-en="Professional execution">تنفيذ احترافي</p>
+                        </div>
+                        
+                        <div class="modern-card rounded-2xl p-6 text-center hover-lift">
+                            <div class="gradient-accent w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                                🎨
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2" data-ar="البلاستر" data-en="Plastering">البلاستر</h4>
+                            <p class="text-sm text-gray-600" data-ar="جودة عالية" data-en="High quality">جودة عالية</p>
+                        </div>
+                        
+                        <div class="modern-card rounded-2xl p-6 text-center hover-lift">
+                            <div class="gradient-secondary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                                ✨
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2" data-ar="التشطيبات" data-en="Finishing">التشطيبات</h4>
+                            <p class="text-sm text-gray-600" data-ar="لمسة نهائية مثالية" data-en="Perfect final touch">لمسة نهائية مثالية</p>
+                        </div>
+                        
+                        <div class="modern-card rounded-2xl p-6 text-center hover-lift">
+                            <div class="gradient-gold w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl">
+                                🔧
+                            </div>
+                            <h4 class="font-bold text-gray-800 mb-2" data-ar="الصيانة" data-en="Maintenance">الصيانة</h4>
+                            <p class="text-sm text-gray-600" data-ar="خدمة شاملة" data-en="Comprehensive service">خدمة شاملة</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Management Section -->
+    <section id="management" class="py-20 gradient-primary text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute top-20 left-20 w-32 h-32 bg-white bg-opacity-10 rounded-full animate-float"></div>
+            <div class="absolute bottom-20 right-20 w-24 h-24 bg-white bg-opacity-10 rounded-full animate-float" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-16 animate-fadeInUp">
+                <div class="inline-block bg-white bg-opacity-20 text-white px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                    <span data-ar="القيادة المتميزة" data-en="Distinguished Leadership">القيادة المتميزة</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span data-ar="فريق الإدارة" data-en="Management Team">فريق الإدارة</span>
+                </h2>
+                <div class="w-24 h-1 bg-white mx-auto rounded-full"></div>
+            </div>
+            
+            <!-- General Manager Spotlight -->
+            <div class="max-w-6xl mx-auto mb-16">
+                <div class="glass-effect rounded-3xl p-8 md:p-12 hover-lift animate-slideInLeft">
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <!-- Profile Image -->
+                        <div class="text-center md:text-right">
+                            <div class="relative inline-block">
+                                <div class="w-48 h-48 md:w-64 md:h-64 gradient-gold rounded-full flex items-center justify-center text-white text-6xl md:text-7xl font-bold mx-auto animate-pulse-custom" >
+                                    <img src="IMG/EHAB.png" alt="" style="width: 260px; height: 260px; border-radius: 100%;" >
+                                </div>
+                                <div class="absolute -bottom-4 -right-4 bg-white bg-opacity-20 w-16 h-16 rounded-full flex items-center justify-center text-white text-2xl animate-bounce">
+                                    👑
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Profile Info -->
+                        <div class="text-center md:text-right">
+                            <div class="bg-white bg-opacity-20 text-white px-4 py-2 rounded-full inline-block text-sm font-semibold mb-4">
+                                <span data-ar="المدير العام" data-en="General Manager">المدير العام</span>
+                            </div>
+                            
+                            <h3 class="text-3xl md:text-4xl font-bold mb-2 leading-tight">
+                                <span class="arabic-text">إيهاب عبد الوكيل محمد عبد الرحيم</span>
+                            </h3>
+                            <h4 class="text-xl md:text-2xl text-cyan-200 font-semibold mb-6">
+                                <span class="english-text">Ehab Abdel Wakil Mohamed Abdel Rahim</span>
+                            </h4>
+                            
+                            <!-- Experience Badge -->
+                            <div class="flex justify-center md:justify-end mb-6">
+                                <div class="bg-white bg-opacity-20 text-white px-6 py-3 rounded-full font-bold text-lg">
+                                    <span data-ar="15+ سنة خبرة" data-en="15+ Years Experience">15+ سنة خبرة</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Description -->
+                            <div class="space-y-4 leading-relaxed">
+                                <p class="text-lg" data-ar="رجل يمتلك رؤية إدارية متقدمة، وخبرة طويلة تمتد لأكثر من 15 عامًا في مجال الإدارة الفنية والهندسية." data-en="A man with advanced managerial vision and extensive experience spanning over 15 years in technical and engineering management.">
+                                    رجل يمتلك رؤية إدارية متقدمة، وخبرة طويلة تمتد لأكثر من 15 عامًا في مجال الإدارة الفنية والهندسية.
+                                </p>
+                                <p class="text-lg" data-ar="قاد العديد من المشاريع بنجاح داخل الإمارات وخارجها، واشتهر بقدرته على تحقيق التوازن بين الجودة والتكلفة والسرعة في التنفيذ." data-en="Successfully led numerous projects within the UAE and abroad, renowned for his ability to balance quality, cost, and execution speed.">
+                                    قاد العديد من المشاريع بنجاح داخل الإمارات وخارجها، واشتهر بقدرته على تحقيق التوازن بين الجودة والتكلفة والسرعة في التنفيذ.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Other Management Team -->
+            <div class="max-w-6xl mx-auto animate-slideInRight">
+                <div class="text-center mb-12">
+                    <h4 class="text-2xl md:text-3xl font-bold mb-4">
+                        <span data-ar="باقي فريق الإدارة" data-en="Rest of Management Team">باقي فريق الإدارة</span>
+                    </h4>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Manager -->
+                    <div class="glass-effect rounded-2xl p-6 text-center hover-lift animate-scaleIn">
+                        <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl font-bold">
+                            م.ي
+                        </div>
+                        <h5 class="text-xl font-bold mb-1">محمد يوسف</h5>
+                        <p class="text-cyan-200 font-semibold mb-2">Mohamed Youssef</p>
+                        <div class="bg-white bg-opacity-20 text-white px-3 py-1 rounded-full text-sm inline-block">
+                            <span data-ar="المدير" data-en="Manager">المدير</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Founding Partner -->
+                    <div class="glass-effect rounded-2xl p-6 text-center hover-lift animate-scaleIn" style="animation-delay: 0.2s;">
+                        <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl font-bold">
+                          <img src="IMG/Screensh0.png" alt="" style="width: 350px; height: 100px; border-radius: 100%;">
+                        </div>
+                        <h5 class="text-xl font-bold mb-1">محمود عبد الوكيل محمد</h5>
+                        <p class="text-cyan-200 font-semibold mb-2">Mahmoud Abdel Wakil Mohamed</p>
+                        <div class="bg-white bg-opacity-20 text-white px-3 py-1 rounded-full text-sm inline-block">
+                            <span data-ar="الشريك المؤسس" data-en="Founding Partner">الشريك المؤسس</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Chief Accountant -->
+                    <div class="glass-effect rounded-2xl p-6 text-center hover-lift animate-scaleIn" style="animation-delay: 0.4s;">
+                        <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl font-bold">
+                            <img src="IMG/Screenshot 2025-08-05 190408.png" alt="" style="width: 100px; height: 100px; border-radius: 100%;">
+                        </div>
+                        <h5 class="text-xl font-bold mb-1">إسلام عبد الفتاح أحمد</h5>
+                        <p class="text-cyan-200 font-semibold mb-2">Islam Abdel Fattah Ahmed</p>
+                        <div class="bg-white bg-opacity-20 text-white px-3 py-1 rounded-full text-sm inline-block" >
+                            <span data-ar="رئيس الحسابات" data-en="Chief Accountant">رئيس الحسابات</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Projects Section -->
+    <section id="achievements" class="py-20 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-fadeInUp">
+                <div class="inline-block gradient-secondary text-white px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                    <span data-ar="إنجازاتنا" data-en="Our Achievements">إنجازاتنا</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    <span data-ar="الإنجازات والمشاريع" data-en="Achievements & Projects">الإنجازات والمشاريع</span>
+                </h2>
+                <div class="w-24 h-1 gradient-secondary mx-auto rounded-full"></div>
+            </div>
+            
+            <!-- Active Projects 2025 Section -->
+            <div class="max-w-7xl mx-auto mb-20">
+                <div class="text-center mb-12 animate-fadeInUp">
+                    <div class="inline-block gradient-primary text-white px-8 py-3 rounded-full text-lg font-bold mb-6">
+                        <span class="text-2xl mr-3">🚧</span>
+                        <span data-ar="المشاريع النشطة 2025" data-en="Active Projects 2025">المشاريع النشطة 2025</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">
+                        <span data-ar="11 مشروع نشط حالياً" data-en="11 Currently Active Projects">11 مشروع نشط حالياً</span>
+                    </h3>
+                    <p class="text-gray-600 max-w-3xl mx-auto leading-relaxed" data-ar="نعمل حالياً على تنفيذ 11 مشروعاً متميزاً في دبي والإمارات، مما يعكس ثقة عملائنا في خبرتنا وجودة أعمالنا" data-en="We are currently executing 11 distinguished projects in Dubai and the UAE, reflecting our clients' trust in our expertise and work quality">
+                        نعمل حالياً على تنفيذ 11 مشروعاً متميزاً في دبي والإمارات، مما يعكس ثقة عملائنا في خبرتنا وجودة أعمالنا
+                    </p>
+                </div>
+                
+                <!-- Projects Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                    <!-- Tower Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group">
+                        <div class="gradient-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🏗️
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">Tower</h4>
+                        <div class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-green-500 h-2 rounded-full" style="width: 75%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="75% مكتمل" data-en="75% Complete">75% مكتمل</p>
+                    </div>
+                    
+                    <!-- Bianca Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.1s;">
+                        <div class="gradient-accent w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🏢
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">Bianca</h4>
+                        <div class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-blue-500 h-2 rounded-full" style="width: 60%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="60% مكتمل" data-en="60% Complete">60% مكتمل</p>
+                    </div>
+                    
+                    <!-- GCC Alreefa Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.2s;">
+                        <div class="gradient-secondary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🏘️
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">GCC Alreefa</h4>
+                        <div class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-purple-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="85% مكتمل" data-en="85% Complete">85% مكتمل</p>
+                    </div>
+                    
+                    <!-- GCC Hospital Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.3s;">
+                        <div class="gradient-gold w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🏥
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">GCC Hospital</h4>
+                        <div class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-yellow-500 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="90% مكتمل" data-en="90% Complete">90% مكتمل</p>
+                    </div>
+                    
+                    <!-- GCC Jewel Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.4s;">
+                        <div class="gradient-dark w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            💎
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">GCC Jewel</h4>
+                        <div class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-indigo-500 h-2 rounded-full" style="width: 70%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="70% مكتمل" data-en="70% Complete">70% مكتمل</p>
+                    </div>
+                    
+                    <!-- GCC Saba Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.5s;">
+                        <div class="gradient-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🌟
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">GCC Saba</h4>
+                        <div class="bg-teal-100 text-teal-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-teal-500 h-2 rounded-full" style="width: 55%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="55% مكتمل" data-en="55% Complete">55% مكتمل</p>
+                    </div>
+                    
+                    <!-- Samana Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.6s;">
+                        <div class="gradient-accent w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🏠
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">Samana</h4>
+                        <div class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-cyan-500 h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="80% مكتمل" data-en="80% Complete">80% مكتمل</p>
+                    </div>
+                    
+                    <!-- Verdana 1 Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.7s;">
+                        <div class="gradient-secondary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🌿
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">Verdana 1</h4>
+                        <div class="bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-emerald-500 h-2 rounded-full" style="width: 65%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="65% مكتمل" data-en="65% Complete">65% مكتمل</p>
+                    </div>
+                    
+                    <!-- Verdana 2 Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.8s;">
+                        <div class="gradient-gold w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🍃
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">Verdana 2</h4>
+                        <div class="bg-lime-100 text-lime-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-lime-500 h-2 rounded-full" style="width: 45%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="45% مكتمل" data-en="45% Complete">45% مكتمل</p>
+                    </div>
+                    
+                    <!-- NES Tower Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 0.9s;">
+                        <div class="gradient-dark w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🏗️
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">NES Tower</h4>
+                        <div class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-slate-500 h-2 rounded-full" style="width: 50%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="50% مكتمل" data-en="50% Complete">50% مكتمل</p>
+                    </div>
+                    
+                    <!-- El-Gundy Tower Project -->
+                    <div class="modern-card rounded-2xl p-6 text-center hover-lift animate-scaleIn group" style="animation-delay: 1.0s;">
+                        <div class="gradient-primary w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-white text-2xl group-hover:scale-110 transition-all">
+                            🏢
+                        </div>
+                        <h4 class="text-lg font-bold text-gray-800 mb-2">El-Gundy Tower</h4>
+                        <div class="bg-rose-100 text-rose-800 px-3 py-1 rounded-full text-sm font-semibold mb-3">
+                            <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2 mb-2">
+                            <div class="bg-rose-500 h-2 rounded-full" style="width: 35%"></div>
+                        </div>
+                        <p class="text-xs text-gray-600" data-ar="35% مكتمل" data-en="35% Complete">35% مكتمل</p>
+                    </div>
+                </div>
+                
+                <!-- Projects Summary Stats -->
+                <div class="mt-12 animate-fadeInUp">
+                    <div class="gradient-dark text-white rounded-3xl p-8">
+                        <div class="text-center mb-8">
+                            <h4 class="text-2xl font-bold mb-2">
+                                <span data-ar="إحصائيات المشاريع النشطة" data-en="Active Projects Statistics">إحصائيات المشاريع النشطة</span>
+                            </h4>
+                            <p class="text-gray-300" data-ar="نظرة شاملة على حالة مشاريعنا الحالية" data-en="Comprehensive overview of our current projects status">نظرة شاملة على حالة مشاريعنا الحالية</p>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                            <div class="text-center bg-white bg-opacity-10 rounded-2xl p-6">
+                                <div class="text-3xl font-bold mb-2 text-green-400">11</div>
+                                <div class="text-sm text-gray-300" data-ar="مشروع نشط" data-en="Active Projects">مشروع نشط</div>
+                            </div>
+                            <div class="text-center bg-white bg-opacity-10 rounded-2xl p-6">
+                                <div class="text-3xl font-bold mb-2 text-blue-400">65%</div>
+                                <div class="text-sm text-gray-300" data-ar="متوسط الإنجاز" data-en="Average Progress">متوسط الإنجاز</div>
+                            </div>
+                            <div class="text-center bg-white bg-opacity-10 rounded-2xl p-6">
+                                <div class="text-3xl font-bold mb-2 text-yellow-400">2025</div>
+                                <div class="text-sm text-gray-300" data-ar="سنة التنفيذ" data-en="Execution Year">سنة التنفيذ</div>
+                            </div>
+                            <div class="text-center bg-white bg-opacity-10 rounded-2xl p-6">
+                                <div class="text-3xl font-bold mb-2 text-purple-400">150+</div>
+                                <div class="text-sm text-gray-300" data-ar="عامل مشارك" data-en="Workers Involved">عامل مشارك</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Previous Completed Projects -->
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12 animate-fadeInUp">
+                    <div class="inline-block bg-gray-100 text-gray-800 px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                        <span data-ar="المشاريع المكتملة" data-en="Completed Projects">المشاريع المكتملة</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">
+                        <span data-ar="إنجازات سابقة" data-en="Previous Achievements">إنجازات سابقة</span>
+                    </h3>
+                </div>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- GCC Tower Project -->
+                    <div class="modern-card rounded-3xl p-8 hover-lift animate-scaleIn">
+                        <div class="gradient-primary w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl mb-6 animate-pulse-custom">
+                            🏗️
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">
+                            <span data-ar="مشروع برج الخليج" data-en="GCC Tower Project">مشروع برج الخليج</span>
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed" data-ar="تم الانتهاء من التنفيذ في وقت قياسي مع الالتزام الكامل بمعايير الجودة والسلامة." data-en="Completed within a record time while fully adhering to quality and safety standards.">
+                            تم الانتهاء من التنفيذ في وقت قياسي مع الالتزام الكامل بمعايير الجودة والسلامة.
+                        </p>
+                        <div class="flex items-center text-sm text-blue-600 font-semibold">
+                            <span class="mr-2">✓</span>
+                            <span data-ar="مكتمل بنجاح" data-en="Successfully Completed">مكتمل بنجاح</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Previous GCC Hospital -->
+                    <div class="modern-card rounded-3xl p-8 hover-lift animate-scaleIn" style="animation-delay: 0.2s;">
+                        <div class="gradient-accent w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl mb-6 animate-pulse-custom">
+                            🏥
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">
+                            <span data-ar="مستشفى GCC السابق" data-en="Previous GCC Hospital">مستشفى GCC السابق</span>
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed" data-ar="عملنا على أعمال البلوك والتشطيبات النهائية بدقة عالية." data-en="We handled block works and final finishes with high precision.">
+                            عملنا على أعمال البلوك والتشطيبات النهائية بدقة عالية.
+                        </p>
+                        <div class="flex items-center text-sm text-green-600 font-semibold">
+                            <span class="mr-2">✓</span>
+                            <span data-ar="تسليم في الموعد" data-en="On-Time Delivery">تسليم في الموعد</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Previous Samana Residential -->
+                    <div class="modern-card rounded-3xl p-8 hover-lift animate-scaleIn" style="animation-delay: 0.4s;">
+                        <div class="gradient-gold w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl mb-6 animate-pulse-custom">
+                            🏠
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">
+                            <span data-ar="مشروع سامانا السكني السابق" data-en="Previous Samana Residential">مشروع سامانا السكني السابق</span>
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed" data-ar="توفير خدمات الصيانة الشاملة بأعلى معايير الكفاءة." data-en="Providing comprehensive maintenance services with top efficiency standards.">
+                            توفير خدمات الصيانة الشاملة بأعلى معايير الكفاءة.
+                        </p>
+                        <div class="flex items-center text-sm text-purple-600 font-semibold">
+                            <span class="mr-2">✓</span>
+                            <span data-ar="صيانة مستمرة" data-en="Ongoing Maintenance">صيانة مستمرة</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners & Success Section -->
+    <section id="partners" class="py-20 gradient-accent text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute top-20 left-20 w-32 h-32 bg-white bg-opacity-10 rounded-full animate-float"></div>
+            <div class="absolute bottom-20 right-20 w-24 h-24 bg-white bg-opacity-10 rounded-full animate-float" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16 animate-fadeInUp">
+                <div class="inline-block bg-white bg-opacity-20 text-white px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                    <span data-ar="شركاؤنا" data-en="Our Partners">شركاؤنا</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span data-ar="شركاء النجاح" data-en="Partners & Clients">شركاء النجاح</span>
+                </h2>
+                <div class="w-24 h-1 bg-white mx-auto rounded-full"></div>
+            </div>
+            
+            <!-- Key Partners -->
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- MODON -->
+                    <div class="glass-effect rounded-3xl p-8 text-center hover-lift animate-scaleIn">
+                        <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-3xl animate-pulse-custom">
+                            🏭
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">
+                            <span data-ar="شركة مدن (MODON)" data-en="MODON Company">شركة مدن (MODON)</span>
+                        </h4>
+                        <p class="leading-relaxed" data-ar="شريك استراتيجي في العديد من المشاريع، حيث نضمن معًا الالتزام بالجودة والمعايير البيئية." data-en="A strategic partner in many projects, ensuring joint commitment to quality and environmental standards.">
+                            شريك استراتيجي في العديد من المشاريع، حيث نضمن معًا الالتزام بالجودة والمعايير البيئية.
+                        </p>
+                    </div>
+                    
+                    <!-- Fayrouz -->
+                    <div class="glass-effect rounded-3xl p-8 text-center hover-lift animate-scaleIn" style="animation-delay: 0.2s;">
+                        <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-3xl animate-pulse-custom">
+                            🌊
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">
+                            <span data-ar="شركة فيروز" data-en="Fayrouz Company">شركة فيروز</span>
+                        </h4>
+                        <p class="leading-relaxed" data-ar="إحدى الشركات الفرعية التي تلعب دورًا محوريًا في توسعة نطاق خدماتنا." data-en="A subsidiary company playing a pivotal role in expanding our service scope.">
+                            إحدى الشركات الفرعية التي تلعب دورًا محوريًا في توسعة نطاق خدماتنا.
+                        </p>
+                    </div>
+                    
+                    <!-- Government Entities -->
+                    <div class="glass-effect rounded-3xl p-8 text-center hover-lift animate-scaleIn" style="animation-delay: 0.4s;">
+                        <div class="bg-white bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-3xl animate-pulse-custom">
+                            🏛️
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">
+                            <span data-ar="الهيئات الحكومية" data-en="Government Entities">الهيئات الحكومية</span>
+                        </h4>
+                        <p class="leading-relaxed" data-ar="تعاون مستمر مع عدة جهات حكومية لضمان دعم التنمية والبنية التحتية." data-en="Ongoing collaboration with various government bodies to support development and infrastructure.">
+                            تعاون مستمر مع عدة جهات حكومية لضمان دعم التنمية والبنية التحتية.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subsidiaries Section -->
+    <section id="subsidiaries" class="py-20 bg-gray-50 relative overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-fadeInUp">
+                <div class="inline-block gradient-gold text-white px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                    <span data-ar="شبكتنا" data-en="Our Network">شبكتنا</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    <span data-ar="الشركات الفرعية" data-en="Subsidiary Companies">الشركات الفرعية</span>
+                </h2>
+                <div class="w-24 h-1 gradient-gold mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="max-w-6xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="modern-card rounded-3xl p-8 text-center hover-lift animate-scaleIn">
+                        <div class="gradient-primary w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-3xl">
+                            🏢
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">فيروز المنصورة</h3>
+                        <p class="text-blue-600 font-semibold">Fayrouz Mansoura</p>
+                    </div>
+                    
+                    <div class="modern-card rounded-3xl p-8 text-center hover-lift animate-scaleIn" style="animation-delay: 0.2s;">
+                        <div class="gradient-accent w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-3xl">
+                            🌊
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">فيروز النيل</h3>
+                        <p class="text-cyan-600 font-semibold">Fayrouz Nile</p>
+                    </div>
+                    
+                    <div class="modern-card rounded-3xl p-8 text-center hover-lift animate-scaleIn" style="animation-delay: 0.4s;">
+                        <div class="gradient-gold w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-3xl">
+                            🏗️
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">فرع فيروز النيل</h3>
+                        <p class="text-yellow-600 font-semibold">Fayrouz Nile Branch</p>
+                    </div>
+                    
+                    <div class="modern-card rounded-3xl p-8 text-center hover-lift animate-scaleIn" style="animation-delay: 0.6s;">
+                        <div class="gradient-secondary w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-white text-3xl">
+                            ⚡
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">حمادة الطلاحي</h3>
+                        <p class="text-pink-600 font-semibold">Hamada El-Tolaihy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workers Section -->
+    <section id="workers" class="py-20 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-fadeInUp">
+                <div class="inline-block gradient-dark text-white px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                    <span data-ar="فريق العمل" data-en="Our Team">فريق العمل</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    <span data-ar="دليل العمال - 150 عامل" data-en="Workers Directory - 150 Workers">دليل العمال - 150 عامل</span>
+                </h2>
+                <div class="w-24 h-1 gradient-dark mx-auto rounded-full"></div>
+            </div>
+            
+            <!-- Search and Filter Controls -->
+            <div class="max-w-6xl mx-auto mb-12">
+                <div class="modern-card rounded-3xl p-6">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2" data-ar="البحث بالاسم" data-en="Search by Name">البحث بالاسم</label>
+                            <input type="text" id="nameSearch" placeholder="ابحث بالاسم..." class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2" data-ar="الشركة" data-en="Company">الشركة</label>
+                            <select id="companyFilter" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                                <option value="" data-ar="جميع الشركات" data-en="All Companies">جميع الشركات</option>
+                                <option value="ميرام ورحمة" data-ar="ميرام ورحمة" data-en="Miram & Rahma">ميرام ورحمة</option>
+                                <option value="فيروز النيل" data-ar="فيروز النيل" data-en="Fayrouz Nile">فيروز النيل</option>
+                                <option value="فيروز المنصورة" data-ar="فيروز المنصورة" data-en="Fayrouz Mansoura">فيروز المنصورة</option>
+                                <option value="حمادة الطلاحي" data-ar="حمادة الطلاحي" data-en="Hamada El-Tolaihy">حمادة الطلاحي</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2" data-ar="العمر" data-en="Age Range">العمر</label>
+                            <select id="ageFilter" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                                <option value="" data-ar="جميع الأعمار" data-en="All Ages">جميع الأعمار</option>
+                                <option value="20-30" data-ar="20-30 سنة" data-en="20-30 years">20-30 سنة</option>
+                                <option value="31-40" data-ar="31-40 سنة" data-en="31-40 years">31-40 سنة</option>
+                                <option value="41-50" data-ar="41-50 سنة" data-en="41-50 years">41-50 سنة</option>
+                                <option value="50+" data-ar="أكثر من 50" data-en="50+ years">أكثر من 50</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2" data-ar="الحالة الاجتماعية" data-en="Marital Status">الحالة الاجتماعية</label>
+                            <select id="maritalFilter" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                                <option value="" data-ar="الكل" data-en="All">الكل</option>
+                                <option value="متزوج" data-ar="متزوج" data-en="Married">متزوج</option>
+                                <option value="أعزب" data-ar="أعزب" data-en="Single">أعزب</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Workers Count Display -->
+            <div class="text-center mb-8">
+                <div class="gradient-dark text-white px-8 py-4 rounded-full inline-block font-bold text-lg">
+                    <span data-ar="إجمالي العمال: " data-en="Total Workers: ">إجمالي العمال: </span>
+                    <span id="workerCount" class="text-2xl">150</span>
+                </div>
+            </div>
+            
+            <!-- Pagination Controls -->
+            <div class="flex justify-center mb-8">
+                <div class="flex items-center space-x-2 space-x-reverse">
+                    <button id="prevPage" class="px-6 py-3 bg-gray-300 text-gray-700 rounded-xl hover:bg-gray-400 transition-all font-semibold" disabled>
+                        <span data-ar="السابق" data-en="Previous">السابق</span>
+                    </button>
+                    <div id="pageNumbers" class="flex space-x-2 space-x-reverse"></div>
+                    <button id="nextPage" class="px-6 py-3 gradient-primary text-white rounded-xl hover:opacity-90 transition-all font-semibold">
+                        <span data-ar="التالي" data-en="Next">التالي</span>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Workers Grid -->
+            <div id="workersGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 max-w-7xl mx-auto">
+                <!-- Workers will be dynamically generated here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 gradient-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute top-10 right-10 w-40 h-40 bg-white bg-opacity-5 rounded-full animate-float"></div>
+            <div class="absolute bottom-20 left-20 w-32 h-32 bg-white bg-opacity-5 rounded-full animate-float" style="animation-delay: 1s;"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center mb-16 animate-fadeInUp">
+                <div class="inline-block bg-white bg-opacity-20 text-white px-6 py-2 rounded-full text-sm font-semibold mb-4">
+                    <span data-ar="تواصل معنا" data-en="Get In Touch">تواصل معنا</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span data-ar="اتصل بنا" data-en="Contact Us">اتصل بنا</span>
+                </h2>
+                <div class="w-24 h-1 bg-white mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-3 gap-12">
+                    <!-- Contact Form -->
+                    <div class="lg:col-span-2 animate-slideInLeft">
+                        <div class="glass-effect rounded-3xl p-8">
+                            <div class="text-center mb-8">
+                                <div class="gradient-accent w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl">
+                                    ✉️
+                                </div>
+                                <h3 class="text-2xl font-bold mb-2">
+                                    <span data-ar="أرسل لنا رسالة" data-en="Send Us a Message">أرسل لنا رسالة</span>
+                                </h3>
+                                <p class="text-gray-300" data-ar="نحن هنا للإجابة على جميع استفساراتكم" data-en="We're here to answer all your inquiries">نحن هنا للإجابة على جميع استفساراتكم</p>
+                            </div>
+                            
+                            <form id="contactForm" class="space-y-6">
+                                <div class="grid md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-300 mb-2" data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label>
+                                        <input type="text" id="fullName" required class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-xl text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all" placeholder="أدخل اسمك الكامل">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium text-gray-300 mb-2" data-ar="رقم الهاتف" data-en="Phone Number">رقم الهاتف</label>
+                                        <input type="tel" id="phoneNumber" required class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-xl text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all" placeholder="+971 XX XXX XXXX">
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-300 mb-2" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                                    <input type="email" id="emailAddress" required class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-xl text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all" placeholder="example@email.com">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-300 mb-2" data-ar="موضوع الرسالة" data-en="Subject">موضوع الرسالة</label>
+                                    <select id="messageSubject" class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-xl text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all">
+                                        <option value="" data-ar="اختر الموضوع" data-en="Select Subject">اختر الموضوع</option>
+                                        <option value="project-inquiry" data-ar="استفسار عن مشروع" data-en="Project Inquiry">استفسار عن مشروع</option>
+                                        <option value="partnership" data-ar="شراكة" data-en="Partnership">شراكة</option>
+                                        <option value="employment" data-ar="توظيف" data-en="Employment">توظيف</option>
+                                        <option value="general" data-ar="استفسار عام" data-en="General Inquiry">استفسار عام</option>
+                                    </select>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-300 mb-2" data-ar="الرسالة" data-en="Message">الرسالة</label>
+                                    <textarea id="messageContent" rows="5" required class="w-full px-4 py-3 bg-white bg-opacity-10 border border-white border-opacity-20 rounded-xl text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all resize-none" placeholder="اكتب رسالتك هنا..."></textarea>
+                                </div>
+                                
+                                <div class="text-center">
+                                    <button type="submit" class="gradient-accent text-white px-12 py-4 rounded-full font-bold text-lg hover:scale-105 transition-all inline-flex items-center">
+                                        <span class="text-2xl mr-3">📤</span>
+                                        <span data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span>
+                                    </button>
+                                </div>
+                                
+                                <!-- Demo Notice -->
+                                <div class="bg-yellow-500 bg-opacity-20 border border-yellow-500 border-opacity-30 rounded-xl p-4 text-center">
+                                    <p class="text-yellow-300 text-sm">
+                                        <span class="font-semibold" data-ar="تنبيه:" data-en="Notice:">تنبيه:</span>
+                                        <span data-ar="هذا نموذج تجريبي - للتواصل الفعلي يرجى استخدام أرقام الهاتف أو البريد الإلكتروني المذكورة" data-en="This is a demo form - for actual contact please use the phone numbers or email provided">هذا نموذج تجريبي - للتواصل الفعلي يرجى استخدام أرقام الهاتف أو البريد الإلكتروني المذكورة</span>
+                                    </p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Information & Quick Actions -->
+                    <div class="animate-slideInRight">
+                        <!-- Manager Info -->
+                        <div class="glass-effect rounded-3xl p-6 mb-8">
+                            <div class="text-center mb-6">
+                                <div class="gradient-gold w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-3xl animate-pulse-custom">
+                                    👨‍💼
+                                </div>
+                                <h3 class="text-xl font-bold mb-1">إيهاب عبد الوكيل محمد عبد الرحيم</h3>
+                                <h4 class="text-lg text-yellow-300 mb-3">Ehab Abdel Wakil Mohamed Abdel Rahim</h4>
+                                <div class="bg-white bg-opacity-20 text-white px-3 py-1 rounded-full inline-block text-sm font-semibold">
+                                    <span data-ar="المدير العام" data-en="General Manager">المدير العام</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Details -->
+                        <div class="glass-effect rounded-3xl p-6 mb-8">
+                            <h4 class="text-lg font-bold mb-4 text-center">
+                                <span data-ar="معلومات الاتصال" data-en="Contact Information">معلومات الاتصال</span>
+                            </h4>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-center">
+                                    <div class="gradient-accent w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">
+                                        📱
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-300" data-ar="المحمول" data-en="Mobile">المحمول</p>
+                                        <p class="font-semibold">+971 556794710</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center">
+                                    <div class="gradient-primary w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">
+                                        ☎️
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-300" data-ar="الأرضي" data-en="Landline">الأرضي</p>
+                                        <p class="font-semibold">+971 42731839</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center">
+                                    <div class="gradient-secondary w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">
+                                        📧
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-300" data-ar="البريد" data-en="Email">البريد</p>
+                                        <p class="font-semibold text-sm">miram_alrahma@yahoo.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center">
+                                    <div class="gradient-gold w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">
+                                        📍
+                                    </div>
+                                    <div>
+                                        <p class="text-xs text-gray-300" data-ar="الموقع" data-en="Location">الموقع</p>
+                                        <p class="font-semibold text-sm" data-ar="دبي، الإمارات" data-en="Dubai, UAE">دبي، الإمارات</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Quick Actions -->
+                        <div class="glass-effect rounded-3xl p-6">
+                            <h4 class="text-lg font-bold mb-4 text-center">
+                                <span data-ar="تواصل سريع" data-en="Quick Contact">تواصل سريع</span>
+                            </h4>
+                            
+                            <div class="space-y-3">
+                                <!-- WhatsApp Button -->
+                                <a href="https://wa.me/971556794710" target="_blank" class="w-full gradient-accent text-white px-6 py-3 rounded-full font-bold hover:scale-105 transition-all inline-flex items-center justify-center">
+                                    <span class="text-xl mr-2">💬</span>
+                                    <span data-ar="واتساب" data-en="WhatsApp">واتساب</span>
+                                </a>
+                                
+                                <!-- Call Button -->
+                                <a href="tel:+971556794710" class="w-full bg-white bg-opacity-20 text-white px-6 py-3 rounded-full font-bold hover:bg-opacity-30 transition-all inline-flex items-center justify-center">
+                                    <span class="text-xl mr-2">📞</span>
+                                    <span data-ar="اتصل الآن" data-en="Call Now">اتصل الآن</span>
+                                </a>
+                                
+                                <!-- Email Button -->
+                                <a href="mailto:miram_alrahma@yahoo.com" class="w-full bg-white bg-opacity-20 text-white px-6 py-3 rounded-full font-bold hover:bg-opacity-30 transition-all inline-flex items-center justify-center">
+                                    <span class="text-xl mr-2">📧</span>
+                                    <span data-ar="إيميل" data-en="Email">إيميل</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white relative overflow-hidden">
+        <div class="container mx-auto px-4 py-16 relative z-10">
+            <!-- Main Footer Content -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Company Info -->
+                <div class="lg:col-span-2">
+                    <div class="flex items-center mb-6">
+                        <div class="gradient-primary w-16 h-16 rounded-full flex items-center justify-center mr-4 text-2xl animate-pulse-custom">
+                            🏗️
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold" data-ar="ميرام ورحمة للأعمال الفنية" data-en="MIRAM & RAHMA TECHNICAL WORKS">ميرام ورحمة للأعمال الفنية</h3>
+                            <p class="text-blue-400 font-semibold" data-ar="شركة ذات مسؤولية محدودة" data-en="Limited Liability Company">شركة ذات مسؤولية محدودة</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-gray-300 mb-6 leading-relaxed" data-ar="نبني المستقبل بأيدي خبيرة ورؤية متقدمة. شركة رائدة في مجال الأعمال الفنية والهندسية منذ عام 2014." data-en="Building the future with expert hands and advanced vision. A leading company in technical and engineering works since 2014.">
+                        نبني المستقبل بأيدي خبيرة ورؤية متقدمة. شركة رائدة في مجال الأعمال الفنية والهندسية منذ عام 2014.
+                    </p>
+                    
+                    <!-- Social Media Links -->
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="#" class="gradient-primary w-12 h-12 rounded-full flex items-center justify-center text-white hover:scale-110 transition-all">
+                            <span class="text-xl">📘</span>
+                        </a>
+                        <a href="#" class="gradient-accent w-12 h-12 rounded-full flex items-center justify-center text-white hover:scale-110 transition-all">
+                            <span class="text-xl">📷</span>
+                        </a>
+                        <a href="#" class="gradient-secondary w-12 h-12 rounded-full flex items-center justify-center text-white hover:scale-110 transition-all">
+                            <span class="text-xl">🐦</span>
+                        </a>
+                        <a href="#" class="gradient-gold w-12 h-12 rounded-full flex items-center justify-center text-white hover:scale-110 transition-all">
+                            <span class="text-xl">💼</span>
+                        </a>
+                        <a href="https://wa.me/971556794710" target="_blank" class="bg-green-500 w-12 h-12 rounded-full flex items-center justify-center text-white hover:scale-110 transition-all">
+                            <span class="text-xl">💬</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white">
+                        <span data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</span>
+                    </h4>
+                    <ul class="space-y-3">
+                        <li>
+                            <a href="#hero" class="text-gray-300 hover:text-white transition-colors flex items-center">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                <span data-ar="الرئيسية" data-en="Home">الرئيسية</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#about" class="text-gray-300 hover:text-white transition-colors flex items-center">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                <span data-ar="من نحن" data-en="About Us">من نحن</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#management" class="text-gray-300 hover:text-white transition-colors flex items-center">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                <span data-ar="الإدارة" data-en="Management">الإدارة</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#achievements" class="text-gray-300 hover:text-white transition-colors flex items-center">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                <span data-ar="الإنجازات" data-en="Achievements">الإنجازات</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#partners" class="text-gray-300 hover:text-white transition-colors flex items-center">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                <span data-ar="الشركاء" data-en="Partners">الشركاء</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#workers" class="text-gray-300 hover:text-white transition-colors flex items-center">
+                                <span class="w-2 h-2 bg-blue-500 rounded-full mr-3"></span>
+                                <span data-ar="العمال" data-en="Workers">العمال</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-white">
+                        <span data-ar="معلومات الاتصال" data-en="Contact Information">معلومات الاتصال</span>
+                    </h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="gradient-accent w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm mt-1">
+                                📱
+                            </div>
+                            <div>
+                                <p class="text-gray-300 text-sm" data-ar="الهاتف المحمول" data-en="Mobile Phone">الهاتف المحمول</p>
+                                <a href="tel:+971556794710" class="text-white font-semibold hover:text-blue-400 transition-colors">+971 556794710</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="gradient-primary w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm mt-1">
+                                ☎️
+                            </div>
+                            <div>
+                                <p class="text-gray-300 text-sm" data-ar="الهاتف الأرضي" data-en="Landline">الهاتف الأرضي</p>
+                                <a href="tel:+971427318390" class="text-white font-semibold hover:text-blue-400 transition-colors">+971 42731839</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="gradient-secondary w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm mt-1">
+                                📧
+                            </div>
+                            <div>
+                                <p class="text-gray-300 text-sm" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</p>
+                                <a href="mailto:miram_alrahma@yahoo.com" class="text-white font-semibold hover:text-blue-400 transition-colors text-sm">miram_alrahma@yahoo.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="gradient-gold w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm mt-1">
+                                📍
+                            </div>
+                            <div>
+                                <p class="text-gray-300 text-sm" data-ar="الموقع" data-en="Location">الموقع</p>
+                                <p class="text-white font-semibold" data-ar="دبي، الإمارات العربية المتحدة" data-en="Dubai, United Arab Emirates">دبي، الإمارات العربية المتحدة</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Bottom Footer -->
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="mb-4 md:mb-0">
+                        <p class="text-gray-400" data-ar="© 2024 ميرام ورحمة للأعمال الفنية. جميع الحقوق محفوظة." data-en="© 2024 MIRAM & RAHMA TECHNICAL WORKS. All rights reserved.">© 2024 ميرام ورحمة للأعمال الفنية. جميع الحقوق محفوظة.</p>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4 space-x-reverse">
+                        <span class="text-gray-400 text-sm" data-ar="تأسست عام" data-en="Established">تأسست عام</span>
+                        <div class="gradient-primary text-white px-4 py-2 rounded-full font-bold">
+                            2014
+                        </div>
+                        <span class="text-gray-400 text-sm" data-ar="سنوات من التميز" data-en="Years of Excellence">سنوات من التميز</span>
+                    </div>
+                </div>
+                
+                <!-- Back to Top Button -->
+                <div class="mt-8">
+                    <button onclick="scrollToSection('hero')" class="gradient-primary text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto hover:scale-110 transition-all">
+                        <span class="text-xl">⬆️</span>
+                    </button>
+                    <p class="text-gray-400 text-sm mt-2" data-ar="العودة للأعلى" data-en="Back to Top">العودة للأعلى</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Language toggle functionality - FIXED
+        let currentLang = 'ar';
+        
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            
+            // Update language button
+            const langIcon = document.getElementById('langIcon');
+            const langText = document.getElementById('langText');
+            
+            if (currentLang === 'ar') {
+                langIcon.textContent = '🇦🇪';
+                langText.textContent = 'العربية';
+                document.documentElement.setAttribute('dir', 'rtl');
+                document.documentElement.setAttribute('lang', 'ar');
+            } else {
+                langIcon.textContent = '🇺🇸';
+                langText.textContent = 'English';
+                document.documentElement.setAttribute('dir', 'ltr');
+                document.documentElement.setAttribute('lang', 'en');
+            }
+            
+            // Update all elements with data-ar and data-en attributes
+            document.querySelectorAll('[data-ar][data-en]').forEach(element => {
+                if (currentLang === 'ar') {
+                    element.textContent = element.getAttribute('data-ar');
+                } else {
+                    element.textContent = element.getAttribute('data-en');
+                }
+            });
+            
+            // Update placeholders
+            updateFormPlaceholders();
+            
+            // Re-render workers with new language
+            if (typeof renderWorkers === 'function') {
+                renderWorkers();
+            }
+        }
+        
+        // Smooth scrolling function
+        function scrollToSection(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        }
+        
+        // Sample workers data (150 workers) - Using 3 base templates
+        const workersData = [];
+        
+        // Base worker templates as requested
+        const workerTemplates = [
+            {
+                arabicName: 'محمد حسام أحمد',
+                englishName: 'Mohamed Hossam Ahmed',
+                maritalStatus: 'متزوج',
+                passportPrefix: 'A',
+                company: 'ميرام ورحمة',
+                baseAge: 23
+            },
+            {
+                arabicName: 'سارة علي محمود',
+                englishName: 'Sara Ali Mahmoud',
+                maritalStatus: 'أعزب',
+                passportPrefix: 'B',
+                company: 'فيروز النيل',
+                baseAge: 29
+            },
+            {
+                arabicName: 'أحمد سامي عبد الله',
+                englishName: 'Ahmed Samy Abdullah',
+                maritalStatus: 'متزوج',
+                passportPrefix: 'C',
+                company: 'حمادة الطلاحي',
+                baseAge: 35
+            }
+        ];
+        
+        const companies = ['ميرام ورحمة', 'فيروز النيل', 'فيروز المنصورة', 'حمادة الطلاحي'];
+        
+        // Generate 150 workers using the 3 templates
+        for (let i = 0; i < 150; i++) {
+            const templateIndex = i % 3;
+            const template = workerTemplates[templateIndex];
+            const workerNumber = Math.floor(i / 3) + 1;
+            
+            // Create passport number based on template and worker number
+            let passportNumber;
+            if (templateIndex === 0) {
+                passportNumber = 'A90002002';
+                if (workerNumber > 1) {
+                    passportNumber = `A9000${2000 + workerNumber}`;
+                }
+            } else if (templateIndex === 1) {
+                passportNumber = 'B12345678';
+                if (workerNumber > 1) {
+                    passportNumber = `B1234${5000 + workerNumber}`;
+                }
+            } else {
+                passportNumber = 'C98765432';
+                if (workerNumber > 1) {
+                    passportNumber = `C9876${5000 + workerNumber}`;
+                }
+            }
+            
+            // Vary age slightly from base age
+            const ageVariation = Math.floor(Math.random() * 6) - 3; // -3 to +3 years
+            const age = Math.max(20, template.baseAge + ageVariation);
+            
+            // Add worker number to name if not the first instance
+            const arabicName = workerNumber > 1 ? `${template.arabicName} ${workerNumber}` : template.arabicName;
+            const englishName = workerNumber > 1 ? `${template.englishName} ${workerNumber}` : template.englishName;
+            
+            // Distribute across all companies
+            const company = companies[i % companies.length];
+            
+            workersData.push({
+                id: i + 1,
+                arabicName: arabicName,
+                englishName: englishName,
+                company: company,
+                age: age,
+                passportNumber: passportNumber,
+                maritalStatus: template.maritalStatus
+            });
+        }
+        
+        let filteredWorkers = [...workersData];
+        let currentPage = 1;
+        const workersPerPage = 20;
+        
+        function renderWorkers() {
+            const startIndex = (currentPage - 1) * workersPerPage;
+            const endIndex = startIndex + workersPerPage;
+            const workersToShow = filteredWorkers.slice(startIndex, endIndex);
+            
+            const workersGrid = document.getElementById('workersGrid');
+            if (!workersGrid) return;
+            
+            workersGrid.innerHTML = '';
+            
+            workersToShow.forEach((worker, index) => {
+                const workerCard = document.createElement('div');
+                workerCard.className = 'modern-card rounded-2xl p-4 text-center hover-lift';
+                workerCard.style.animation = `scaleIn 0.5s ease-out ${index * 0.1}s forwards`;
+                workerCard.style.opacity = '0';
+                
+                const initials = worker.arabicName.split(' ').map(name => name.charAt(0)).join('').substring(0, 2);
+                const colors = ['gradient-primary', 'gradient-accent', 'gradient-secondary', 'gradient-gold', 'gradient-dark'];
+                const bgColor = colors[worker.id % colors.length];
+                
+                workerCard.innerHTML = `
+                    <div class="text-center">
+                        <!-- Profile Picture Placeholder -->
+                        <div class="w-16 h-16 ${bgColor} rounded-full flex items-center justify-center text-white text-lg font-bold mx-auto mb-3 animate-pulse-custom">
+                            ${initials}
+                        </div>
+                        
+                        <!-- Worker Info -->
+                        <h5 class="font-bold text-gray-800 text-sm mb-2">
+                            ${currentLang === 'ar' ? worker.arabicName : worker.englishName}
+                        </h5>
+                        
+                        <div class="space-y-1 text-xs text-gray-600">
+                            <div class="flex justify-between">
+                                <span>${currentLang === 'ar' ? 'الشركة:' : 'Company:'}</span>
+                                <span class="font-medium">${worker.company}</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>${currentLang === 'ar' ? 'العمر:' : 'Age:'}</span>
+                                <span class="font-medium">${worker.age}</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>${currentLang === 'ar' ? 'جواز السفر:' : 'Passport:'}</span>
+                                <span class="font-medium text-xs">${worker.passportNumber}</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>${currentLang === 'ar' ? 'الحالة:' : 'Status:'}</span>
+                                <span class="font-medium">${worker.maritalStatus}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                workersGrid.appendChild(workerCard);
+            });
+            
+            updatePagination();
+        }
+        
+        function updatePagination() {
+            const totalPages = Math.ceil(filteredWorkers.length / workersPerPage);
+            const pageNumbers = document.getElementById('pageNumbers');
+            const prevButton = document.getElementById('prevPage');
+            const nextButton = document.getElementById('nextPage');
+            
+            if (!pageNumbers || !prevButton || !nextButton) return;
+            
+            // Update page numbers
+            pageNumbers.innerHTML = '';
+            for (let i = 1; i <= totalPages; i++) {
+                const pageButton = document.createElement('button');
+                pageButton.className = `px-4 py-2 rounded-xl transition-all font-semibold ${i === currentPage ? 'gradient-primary text-white' : 'bg-gray-200 text-gray-700 hover:bg-gray-300'}`;
+                pageButton.textContent = i;
+                pageButton.onclick = () => {
+                    currentPage = i;
+                    renderWorkers();
+                };
+                pageNumbers.appendChild(pageButton);
+            }
+            
+            // Update prev/next buttons
+            prevButton.disabled = currentPage === 1;
+            nextButton.disabled = currentPage === totalPages;
+            
+            prevButton.className = `px-6 py-3 rounded-xl transition-all font-semibold ${currentPage === 1 ? 'bg-gray-300 text-gray-500 cursor-not-allowed' : 'bg-gray-300 text-gray-700 hover:bg-gray-400'}`;
+            nextButton.className = `px-6 py-3 rounded-xl transition-all font-semibold ${currentPage === totalPages ? 'bg-gray-300 text-gray-500 cursor-not-allowed' : 'gradient-primary text-white hover:opacity-90'}`;
+        }
+        
+        function filterWorkers() {
+            const nameSearch = document.getElementById('nameSearch')?.value.toLowerCase() || '';
+            const companyFilter = document.getElementById('companyFilter')?.value || '';
+            const ageFilter = document.getElementById('ageFilter')?.value || '';
+            const maritalFilter = document.getElementById('maritalFilter')?.value || '';
+            
+            filteredWorkers = workersData.filter(worker => {
+                const matchesName = worker.arabicName.toLowerCase().includes(nameSearch) || 
+                                  worker.englishName.toLowerCase().includes(nameSearch);
+                const matchesCompany = !companyFilter || worker.company === companyFilter;
+                const matchesAge = !ageFilter || checkAgeRange(worker.age, ageFilter);
+                const matchesMarital = !maritalFilter || worker.maritalStatus === maritalFilter;
+                
+                return matchesName && matchesCompany && matchesAge && matchesMarital;
+            });
+            
+            currentPage = 1;
+            const workerCount = document.getElementById('workerCount');
+            if (workerCount) {
+                workerCount.textContent = filteredWorkers.length;
+            }
+            renderWorkers();
+        }
+        
+        function checkAgeRange(age, range) {
+            switch(range) {
+                case '20-30': return age >= 20 && age <= 30;
+                case '31-40': return age >= 31 && age <= 40;
+                case '41-50': return age >= 41 && age <= 50;
+                case '50+': return age > 50;
+                default: return true;
+            }
+        }
+        
+        function updateFormPlaceholders() {
+            const nameSearch = document.getElementById('nameSearch');
+            const fullNameInput = document.getElementById('fullName');
+            const phoneInput = document.getElementById('phoneNumber');
+            const emailInput = document.getElementById('emailAddress');
+            const messageInput = document.getElementById('messageContent');
+            
+            if (nameSearch) {
+                nameSearch.placeholder = currentLang === 'ar' ? 'ابحث بالاسم...' : 'Search by name...';
+            }
+            if (fullNameInput) {
+                fullNameInput.placeholder = currentLang === 'ar' ? 'أدخل اسمك الكامل' : 'Enter your full name';
+            }
+            if (phoneInput) {
+                phoneInput.placeholder = currentLang === 'ar' ? '+971 XX XXX XXXX' : '+971 XX XXX XXXX';
+            }
+            if (emailInput) {
+                emailInput.placeholder = currentLang === 'ar' ? 'example@email.com' : 'example@email.com';
+            }
+            if (messageInput) {
+                messageInput.placeholder = currentLang === 'ar' ? 'اكتب رسالتك هنا...' : 'Write your message here...';
+            }
+        }
+        
+        // Event listeners
+        document.addEventListener('DOMContentLoaded', function() {
+            // Language toggle - FIXED
+            const langToggle = document.getElementById('langToggle');
+            if (langToggle) {
+                langToggle.addEventListener('click', toggleLanguage);
+            }
+            
+            // Mobile menu toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        // Close mobile menu if open
+                        if (mobileMenu) {
+                            mobileMenu.classList.add('hidden');
+                        }
+                    }
+                });
+            });
+
+            // Navbar scroll effect
+            window.addEventListener('scroll', function() {
+                const navbar = document.getElementById('navbar');
+                if (navbar) {
+                    if (window.scrollY > 100) {
+                        navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                        navbar.style.backdropFilter = 'blur(20px)';
+                    } else {
+                        navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                        navbar.style.backdropFilter = 'blur(20px)';
+                    }
+                }
+            });
+            
+            // Workers filtering
+            const nameSearch = document.getElementById('nameSearch');
+            const companyFilter = document.getElementById('companyFilter');
+            const ageFilter = document.getElementById('ageFilter');
+            const maritalFilter = document.getElementById('maritalFilter');
+            
+            if (nameSearch) nameSearch.addEventListener('input', filterWorkers);
+            if (companyFilter) companyFilter.addEventListener('change', filterWorkers);
+            if (ageFilter) ageFilter.addEventListener('change', filterWorkers);
+            if (maritalFilter) maritalFilter.addEventListener('change', filterWorkers);
+            
+            // Pagination
+            const prevPage = document.getElementById('prevPage');
+            const nextPage = document.getElementById('nextPage');
+            
+            if (prevPage) {
+                prevPage.addEventListener('click', () => {
+                    if (currentPage > 1) {
+                        currentPage--;
+                        renderWorkers();
+                    }
+                });
+            }
+            
+            if (nextPage) {
+                nextPage.addEventListener('click', () => {
+                    const totalPages = Math.ceil(filteredWorkers.length / workersPerPage);
+                    if (currentPage < totalPages) {
+                        currentPage++;
+                        renderWorkers();
+                    }
+                });
+            }
+            
+            // Initial render
+            renderWorkers();
+            
+            // Contact form functionality
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form data
+                    const formData = {
+                        name: document.getElementById('fullName')?.value || '',
+                        phone: document.getElementById('phoneNumber')?.value || '',
+                        email: document.getElementById('emailAddress')?.value || '',
+                        subject: document.getElementById('messageSubject')?.value || '',
+                        message: document.getElementById('messageContent')?.value || ''
+                    };
+                    
+                    // Show loading state
+                    const submitBtn = e.target.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = `
+                        <span class="text-2xl mr-3">⏳</span>
+                        <span>${currentLang === 'ar' ? 'جاري الإرسال...' : 'Sending...'}</span>
+                    `;
+                    submitBtn.disabled = true;
+                    
+                    // Simulate form submission (since this is a demo)
+                    setTimeout(() => {
+                        // Show success message
+                        const successMessage = document.createElement('div');
+                        successMessage.className = 'bg-green-500 bg-opacity-20 border border-green-500 border-opacity-30 rounded-xl p-4 text-center mt-4';
+                        successMessage.innerHTML = `
+                            <p class="text-green-300">
+                                <span class="font-semibold">${currentLang === 'ar' ? 'تم الإرسال!' : 'Sent Successfully!'}</span>
+                                <span>${currentLang === 'ar' ? 'شكراً لتواصلكم معنا. سنرد عليكم قريباً.' : 'Thank you for contacting us. We\'ll get back to you soon.'}</span>
+                            </p>
+                        `;
+                        
+                        // Insert success message
+                        contactForm.appendChild(successMessage);
+                        
+                        // Reset form
+                        contactForm.reset();
+                        
+                        // Reset button
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                        
+                        // Remove success message after 5 seconds
+                        setTimeout(() => {
+                            if (successMessage.parentNode) {
+                                successMessage.remove();
+                            }
+                        }, 5000);
+                        
+                    }, 2000);
+                });
+            }
+            
+            // Intersection Observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all animated elements
+            document.querySelectorAll('.animate-fadeInUp, .animate-slideInLeft, .animate-slideInRight, .animate-scaleIn').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                observer.observe(el);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96a72b8f04e220cb',t:'MTc1NDQwNjA5MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
